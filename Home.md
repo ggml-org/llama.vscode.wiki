@@ -15,6 +15,7 @@ Now you could start using llams-vscode extension.
 Enjoy!  
   
 ### For Mac  
+#### Prerequisites - [Homebrew](https://brew.sh/)
 1. Install llama.cpp with the command  
 `brew install llama.cpp`  
 2. Download the LLM model and run llama.cpp server (combined in one command)  
