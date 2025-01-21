@@ -11,7 +11,7 @@
 - If you have less than 16GB VRAM run from shell the following command:  
 `llama-server --hf-repo ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --hf-file qwen2.5-coder-1.5b-q8_0.gguf --port 8012 -ngl 99 -fa -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`   
 If the file is not available (first time) it will be downloaded (this could take some time) and after that llama.cpp server will be started.  
-Now you could start using llama-vscode extension. 
+Now you could start using llama-vscode extension.   
 Enjoy!  
   
 ### For Mac  
