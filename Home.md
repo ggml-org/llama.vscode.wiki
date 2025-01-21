@@ -5,7 +5,8 @@
 2. Download the LLM model and run llama.cpp server (combined in one command)  
 2.1. No GPUs - run from shell the following command:  
 `llama-server --hf-repo ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF --hf-file qwen2.5-coder-7b-q8_0.gguf --port 8012 -c 2048 -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`  
-2.2. With Nvidia GPUs and installed latest cuda  
+  
+2.2. With Nvidia GPUs and installed latest cuda
 - If you have more than 16GB VRAM run from shell the following command:  
 `llama-server --hf-repo ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF --hf-file qwen2.5-coder-7b-q8_0.gguf --port 8012 -ngl 99 -fa -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`  
 - If you have less than 16GB VRAM run from shell the following command:  
@@ -32,6 +33,7 @@ Enjoy!
 2.1 No GPUs  
 In the extracted files folder put the model qwen2.5-coder-1.5b-q8_0.gguf and start llama.cpp server from command window:   
 `llama-server.exe -m qwen2.5-coder-1.5b-q8_0.gguf --port 8012 -c 2048 -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`  
+  
 2.2 With Nvidia GPUs and installed latest cuda  
 In the extracted files folder put the model qwen2.5-coder-1.5b-q8_0.gguf and start llama.cpp server from command window:    
 `llama-server.exe -m qwen2.5-coder-1.5b-q8_0.gguf --port 8012 -c 2048 --n-gpu-layers 99 -fa -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256 `  
