@@ -1,9 +1,9 @@
 ## Generate a commit message  
 
-*Requred servers*
+### Requred servers
 - Chat server
 
-*How to use it*  
+### How to use it 
 In the source control panel just click on the star button (near the commit button).  
 This generate a commit message, based on the current changes.   
 

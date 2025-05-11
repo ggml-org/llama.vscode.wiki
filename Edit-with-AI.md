@@ -1,9 +1,9 @@
 ## Edit with AI  
 
-*Requred servers*
+### Requred servers
 - Chat server
 
-*How to use it*  
+### How to use it  
 - Select the source code you want to edit. 
 - Right click on it and click on llama.vscode::Edit Selected Text with AI (or use Ctrl+Shift+E)
 - Enter the instructions for editing

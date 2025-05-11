@@ -1,9 +1,9 @@
 ## Chat with AI  
 
-*Requred servers*
+### Requred servers
 - Chat server
 
-*How to use it*  
+### How to use it 
 This is a conversation with the local AI. Mainly for asking questions for reference instead of searching with google. It doesn't use the project information and therefore is fast.
 - Press Ctrl+; (or select from llama.vscode menu Chat with AI) - A chat window will open inside VS Code
 - Enter your message and start the chat

@@ -1,9 +1,9 @@
 ## Code completion
 
-*Requred servers*
+### Requred servers
 - Completion server
 
-*How to use it*  
+### How to use it
 Every change in the editor will trigger a completion request to the server.
 - Accept with a Tab
 - Reject with Esc
