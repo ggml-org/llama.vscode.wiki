@@ -1,18 +1,6 @@
 ## Setup instructions for llama.cpp server
 
-### For Linux  
-1. Download the release files for your OS from https://github.com/ggerganov/llama.cpp/releases (or build from source).  
-2. Download the LLM model and run llama.cpp server (combined in one command)  
-2.1. No GPUs - run from shell the following command:  
-`llama-server --hf-repo ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF --hf-file qwen2.5-coder-7b-q8_0.gguf --port 8012 -c 2048 -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`   
-2.2. With Nvidia GPUs and installed latest cuda
-- If you have more than 16GB VRAM run from shell the following command:  
-`llama-server --hf-repo ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF --hf-file qwen2.5-coder-7b-q8_0.gguf --port 8012 -ngl 99 -fa -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`  
-- If you have less than 16GB VRAM run from shell the following command:  
-`llama-server --hf-repo ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --hf-file qwen2.5-coder-1.5b-q8_0.gguf --port 8012 -ngl 99 -fa -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`   
-If the file is not available (first time) it will be downloaded (this could take some time) and after that llama.cpp server will be started.  
-Now you could start using llama-vscode extension.   
-Enjoy!  
+### [Linux](https://github.com/ggml-org/llama.vscode/wiki/Linux)  
   
 ### For Mac  
 #### Prerequisites - [Homebrew](https://brew.sh/)
