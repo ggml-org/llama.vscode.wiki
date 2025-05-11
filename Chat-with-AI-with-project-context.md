@@ -4,7 +4,7 @@
 - Chat server
 - Embeddings server
 
-*How to use it*  
+### How to use it
 This is a conversation with the local AI. It uses the project information and therefore is slower than Chat with AI, but could answer questions related to the project.
 - Press Ctrl+Shift+; (or select from llama.vscode menu Chat with AI with project context) 
 - Enter your question
