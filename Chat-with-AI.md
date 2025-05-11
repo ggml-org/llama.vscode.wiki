@@ -1,3 +1,12 @@
-There are two types of chatting with AI
-- Without project context or simply "Chat with AI"
-- With project context or "Chat wth AI with project context"
+## Chat with AI  
+
+*Requred servers*
+- Chat server
+
+*How to use it*  
+This is a conversation with the local AI. Mainly for asking questions for reference instead of searching with google. It doesn't use the project information and therefore is fast.
+- Press Ctrl+; (or select from llama.vscode menu Chat with AI) - A chat window will open inside VS Code
+- Enter your message and start the chat
+
+
+![Chat with AI]()
