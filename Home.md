@@ -19,3 +19,7 @@
 ### [Edit with AI](https://github.com/ggml-org/llama.vscode/wiki/Edit-with-AI) 
 
 ### [Generate commit message](https://github.com/ggml-org/llama.vscode/wiki/Generate-commit-message) 
+
+### [Statusbar](https://github.com/ggml-org/llama.vscode/wiki/Statusbar)
+
+### [Menu](https://github.com/ggml-org/llama.vscode/wiki/Statusbar)
