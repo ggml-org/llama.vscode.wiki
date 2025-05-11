@@ -8,7 +8,7 @@
     
 [More details about llama.cpp server](https://github.com/ggerganov/llama.cpp/blob/master/examples/server/)
 
-## Setup instructions for llama.cpp server
+## Features
 
 ### [Code completion](https://github.com/ggml-org/llama.vscode/wiki/Code-completion) 
 

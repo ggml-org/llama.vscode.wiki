@@ -34,7 +34,7 @@ If the file is not available (first time) it will be downloaded (this could take
     - Chat Models    
 
 *Instructions*  
-Same like code completion server, but use autoregressive model and a little bit different parameters.  
+Same like code completion server, but use chat model and a little bit different parameters.  
 
 CPU-only:  
 `llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011`  
@@ -56,5 +56,5 @@ With Nvidia GPUs and installed cuda drivers
     - Embedding    
 
 *Instructions*  
-Same like code completion server, but use autoregressive model and a little bit different parameters.   
+Same like code completion server, but use embeddings model and a little bit different parameters.   
 `llama-server -hf ggml-org/Nomic-Embed-Text-V2-GGUF --port 8010 -ub 2048 -b 2048 --ctx-size 2048 --embeddings`  
