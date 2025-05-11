@@ -14,4 +14,4 @@ This is a conversation with the local AI. It uses the project information and th
 - Press Esc if you want to return from the chat to the editor
 
 
-![Chat with AI with project context]()
+![Chat with AI with project context](https://github.com/user-attachments/assets/d5753717-1d85-4e4e-a093-53b0ed5f51dc)
