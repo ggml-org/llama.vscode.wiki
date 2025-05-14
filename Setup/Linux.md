@@ -10,8 +10,11 @@
 1. Download the release files for your OS from [llama.cpp releases.](https://github.com/ggerganov/llama.cpp/releases) (or build from source).  
 2. Download the LLM model and run llama.cpp server (combined in one command)  
 
-CPU only  
-`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --port 8012 -ub 512 -b 512 --ctx-size 0 --cache-reuse 256`   
+CPU only
+
+```bash
+llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --port 8012 -ub 512 -b 512 --ctx-size 0 --cache-reuse 256
+```
 
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM  
