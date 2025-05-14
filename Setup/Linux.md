@@ -40,7 +40,7 @@ If the file is not available (first time) it will be downloaded (this could take
 Same like code completion server, but use chat model and a little bit different parameters.  
 
 CPU-only:  
-`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011`  
+`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
 
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM  
