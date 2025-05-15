@@ -13,6 +13,7 @@
 ```bash  
 `brew install llama.cpp`  
 ```
+```
 2. Download the LLM model and run llama.cpp server (combined in one command)  
 - If you have more than 16GB VRAM:  
 ```bash
@@ -20,6 +21,7 @@
 --ctx-size 0 --cache-reuse 256`  
 ```
 - If you have less than 16GB VRAM:  
+```bash
 ```bash
 `llama-server --hf-repo ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --hf-file qwen2.5-coder-1.5b-q8_0.gguf --port 8012 -ngl 99 -fa -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`  
 ```

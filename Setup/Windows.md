@@ -8,18 +8,16 @@
     - FIM (fill in the middle)  
 
 *Instructions*
-1. Download file qwen2.5-coder-1.5b-q8_0.gguf from https://huggingface.co/ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF/blob/main/qwen2.5-coder-1.5b-q8_0.gguf  
-2. Download the release files for Windows from https://github.com/ggerganov/llama.cpp/releases and extract them.  
+Download the release files for Windows for llama.cpp from [releases](https://github.com/ggerganov/llama.cpp/releases). For CPU use llama-*-bin-win-cpu-*.zip. For Nvidia: llama-*-bin-win-cuda*-x64.zip and if you don't have cuda drivers installed also cudart-llama-bin-win-cuda*-x64.zip.
+
 3. Run llama.cpp server  
-3.1 No GPUs  
-In the extracted files folder put the model qwen2.5-coder-1.5b-q8_0.gguf and start llama.cpp server from command window:   
+3.1 No GPUs   
 ```bash
-`llama-server.exe -m qwen2.5-coder-1.5b-q8_0.gguf --port 8012 -c 2048 -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256`  
+`llama-server.exe --fim-qwen-1.5b-default --port 8012`  
 ```
-3.2 With Nvidia GPUs and installed latest cuda  
-In the extracted files folder put the model qwen2.5-coder-1.5b-q8_0.gguf and start llama.cpp server from command window:    
+3.2 With Nvidia GPUs and installed latest cuda     
 ```bash
-`llama-server.exe -m qwen2.5-coder-1.5b-q8_0.gguf --port 8012 -c 2048 --n-gpu-layers 99 -fa -ub 1024 -b 1024 -dt 0.1 --ctx-size 0 --cache-reuse 256 `  
+`llama-server.exe --fim-qwen-1.5b-default --port 8012 -ngl 99`  
 ```
 Now you could start using llama-vscode extension.  
 
@@ -46,15 +44,15 @@ CPU-only:
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM  
 ```bash
-`llama-server.exe -hf qwen2.5-coder-7b-instruct-q8_0.gguf --port 8011 -np 2`  
+`llama-server.exe -hf qwen2.5-coder-7b-instruct-q8_0.gguf --port 8011 -np 2 -ngl 99`  
 ```
 - less than 16GB VRAM  
 ```bash
-`llama-server.exe -hf qwen2.5-coder-3b-instruct-q8_0.gguf --port 8011 -np 2`  
+`llama-server.exe -hf qwen2.5-coder-3b-instruct-q8_0.gguf --port 8011 -np 2 -ngl 99`  
 ```
 - less than 8GB VRAM  
 ```bash
-`llama-server.exe -hf qwen2.5-coder-1.5b-instruct-q8_0.gguf --port 8011 -np 2` 
+`llama-server.exe -hf qwen2.5-coder-1.5b-instruct-q8_0.gguf --port 8011 -np 2 -ngl 99` 
 ```
 
 

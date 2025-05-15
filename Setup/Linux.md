@@ -10,16 +10,25 @@
 1. Download the release files for your OS from [llama.cpp releases.](https://github.com/ggerganov/llama.cpp/releases) (or build from source).  
 2. Download the LLM model and run llama.cpp server (combined in one command)  
 
-CPU only  
-`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --port 8012 -ub 512 -b 512 --ctx-size 0 --cache-reuse 256`   
+CPU only
+
+```bash
+llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --port 8012 -ub 512 -b 512 --ctx-size 0 --cache-reuse 256
+```
 
 With Nvidia GPUs and installed cuda drivers  
-- more than 16GB VRAM  
-`llama-server --fim-qwen-7b-default`  
+- more than 16GB VRAM 
+```bash 
+`llama-server --fim-qwen-7b-default -ngl 99`  
+```
 - less than 16GB VRAM  
-`llama-server --fim-qwen-3b-default`  
+```bash
+`llama-server --fim-qwen-3b-default -ngl 99`  
+```
 - less than 8GB VRAM  
-`llama-server --fim-qwen-1.5b-default`  
+```bash
+`llama-server --fim-qwen-1.5b-default -ngl 99`  
+```
 If the file is not available (first time) it will be downloaded (this could take some time) and after that llama.cpp server will be started.  
   
   
@@ -37,15 +46,23 @@ If the file is not available (first time) it will be downloaded (this could take
 Same like code completion server, but use chat model and a little bit different parameters.  
 
 CPU-only:  
-`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011`  
+```bash
+`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+```
 
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM  
-`llama-server -hf ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF --port 8011`  
+```bash
+`llama-server -hf ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+```
 - less than 16GB VRAM  
-`llama-server -hf ggml-org/Qwen2.5-Coder-3B-Instruct-Q8_0-GGUF --port 8011`  
+```bash
+`llama-server -hf ggml-org/Qwen2.5-Coder-3B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+```
 - less than 8GB VRAM  
-`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011` 
+```bash
+`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+```
 
 
 ### Embeddings server  
@@ -56,5 +73,7 @@ With Nvidia GPUs and installed cuda drivers
     - Embedding    
 
 *Instructions*  
-Same like code completion server, but use embeddings model and a little bit different parameters.   
+Same like code completion server, but use embeddings model and a little bit different parameters. 
+```bash  
 `llama-server -hf ggml-org/Nomic-Embed-Text-V2-GGUF --port 8010 -ub 2048 -b 2048 --ctx-size 2048 --embeddings`  
+```

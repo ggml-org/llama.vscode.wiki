@@ -6,7 +6,7 @@
   
 ### [Windows](https://github.com/ggml-org/llama.vscode/wiki/Windows)
     
-[More details about llama.cpp server](https://github.com/ggerganov/llama.cpp/blob/master/examples/server/)
+[More details about llama.cpp server](https://github.com/ggerganov/llama.cpp/blob/master/tools/server/)
 
 ## Features
 
