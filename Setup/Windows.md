@@ -21,7 +21,7 @@ No GPUs
 ```bash
 `llama-server.exe --fim-qwen-1.5b-default --port 8012`  
 ```
-With Nvidia GPUs and installed latest cuda     
+With GPUs     
 ```bash
 `llama-server.exe --fim-qwen-1.5b-default --port 8012 -ngl 99`  
 ```  
