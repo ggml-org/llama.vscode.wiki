@@ -8,7 +8,7 @@
     - FIM (fill in the middle)  
 
 *Instructions*
-### Install llama.cpp
+#### Install llama.cpp
 ```bash
 winget install llama.cpp
 ```
@@ -16,7 +16,7 @@ OR
   
 Download the release files for Windows for llama.cpp from [releases](https://github.com/ggerganov/llama.cpp/releases). For CPU use llama-*-bin-win-cpu-*.zip. For Nvidia: llama-*-bin-win-cuda*-x64.zip and if you don't have cuda drivers installed also cudart-llama-bin-win-cuda*-x64.zip.
 
-### Run llama.cpp server  
+#### Run llama.cpp server  
 No GPUs   
 ```bash
 `llama-server.exe --fim-qwen-1.5b-default --port 8012`  
