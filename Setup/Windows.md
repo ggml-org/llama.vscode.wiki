@@ -8,7 +8,9 @@
     - FIM (fill in the middle)  
 
 *Instructions*
+```bash
 winget install llama.cpp
+```
 OR
 Download the release files for Windows for llama.cpp from [releases](https://github.com/ggerganov/llama.cpp/releases). For CPU use llama-*-bin-win-cpu-*.zip. For Nvidia: llama-*-bin-win-cuda*-x64.zip and if you don't have cuda drivers installed also cudart-llama-bin-win-cuda*-x64.zip.
 
