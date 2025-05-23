@@ -12,18 +12,19 @@
 winget install llama.cpp
 ```
 OR  
+  
 Download the release files for Windows for llama.cpp from [releases](https://github.com/ggerganov/llama.cpp/releases). For CPU use llama-*-bin-win-cpu-*.zip. For Nvidia: llama-*-bin-win-cuda*-x64.zip and if you don't have cuda drivers installed also cudart-llama-bin-win-cuda*-x64.zip.
 
-3. Run llama.cpp server  
-3.1 No GPUs   
+Run llama.cpp server  
+No GPUs   
 ```bash
 `llama-server.exe --fim-qwen-1.5b-default --port 8012`  
 ```
-3.2 With Nvidia GPUs and installed latest cuda     
+With Nvidia GPUs and installed latest cuda     
 ```bash
 `llama-server.exe --fim-qwen-1.5b-default --port 8012 -ngl 99`  
 ```  
-If you've instaled llama.cpp with winget you could skip the .exe suffix and use just llama-server in the commands.  
+If you've installed llama.cpp with winget you could skip the .exe suffix and use just llama-server in the commands.  
 
 Now you could start using llama-vscode extension for code completion.  
 
