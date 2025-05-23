@@ -35,7 +35,7 @@ Now you could start using llama-vscode extension for code completion.
     - Chat with AI  
     - Chat with AI with project context  
     - Edit with AI  
-    - Generage commit message  
+    - Generate commit message  
 
 *LLM type*  
     - Chat Models    
