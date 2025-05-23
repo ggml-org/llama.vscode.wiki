@@ -10,7 +10,7 @@
 *Instructions*
 #### Install llama.cpp
 ```bash
-winget install llama.cpp
+`winget install llama.cpp`
 ```
 OR  
   
