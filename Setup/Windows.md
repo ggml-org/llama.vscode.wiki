@@ -1,5 +1,9 @@
 ### Setup llama.cpp servers for Windows  
 
+Show llama-vscode menu (Ctrl+Shift+M) and select "Install/upgrade llama.cpp" (if not yet done). After that add/select the models you want to use.   
+
+The instructions below are left for a reference, but now it is possible to do it easier - add a model from the menu and select it.
+
 ### Code completion server
 *Used for*  
     - code completion
@@ -34,6 +38,7 @@ Now you could start using llama-vscode extension.
     - Chat Models    
 
 *Instructions*  
+
 Same like code completion server, but use chat model and a little bit different parameters.  
 
 CPU-only:  

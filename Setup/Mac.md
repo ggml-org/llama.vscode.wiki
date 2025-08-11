@@ -1,4 +1,9 @@
 ### Setup llama.cpp servers for Mac  
+
+Show llama-vscode menu (Ctrl+Shift+M) and select "Install/upgrade llama.cpp" (if not yet done). After that add/select the models you want to use.   
+
+The instructions below are left for a reference, but now it is possible to do it easier - add a model from the menu and select it.
+
 #### Prerequisites - [Homebrew](https://brew.sh/)
 
 ### Code completion server
@@ -9,6 +14,8 @@
     - FIM (fill in the middle)  
 
 *Instructions*
+
+
 1. Install llama.cpp with the command
 ```bash  
 `brew install llama.cpp`  

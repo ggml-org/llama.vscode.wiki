@@ -1,4 +1,10 @@
 ## Setup llama.cpp server for Linux 
+
+1. Download the release files for your OS from [llama.cpp releases.](https://github.com/ggerganov/llama.cpp/releases) (or build from source).  
+2. Add the bin folder to PATH, so that it is globally available
+
+The configurations below are left for a reference, but now it is possible to do it easier - add a model from the menu and select it.
+
 ### Code completion server
 *Used for*  
     - code completion
@@ -7,8 +13,6 @@
     - FIM (fill in the middle)  
 
 *Instructions*  
-1. Download the release files for your OS from [llama.cpp releases.](https://github.com/ggerganov/llama.cpp/releases) (or build from source).  
-2. Download the LLM model and run llama.cpp server (combined in one command)  
 
 CPU only
 
