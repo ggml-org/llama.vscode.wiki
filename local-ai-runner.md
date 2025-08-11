@@ -1,7 +1,7 @@
-## Use as local AI runner (as LMStudio, Ollama, etc.) 
+## Use as local AI runner (as LM Studio, Ollama, etc.) 
 
 ### Overview
-llama-vscode could be used as a local AI runner (as LM Studio, Ollama, etc.) . Models are searched in huggingface. After a model is selected, llama-vscode automatically downloads it and starts a llama-server with it. With this the user could start chatting with an AI.
+llama-vscode could be used as a local AI runner (as LM Studio, Ollama, etc.) . Models are searched in Huggingface. After a model is selected, llama-vscode automatically downloads it and starts a llama-server with it. With this the user could start chatting with an AI.
 
 ### How to use it
 1. Show Llama Agent panel (Ctrl+Shift+A or from llama-vscode menu)
