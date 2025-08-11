@@ -15,7 +15,7 @@ The best wey to prepare the environment for the agent is by selecting and Orches
 
 Optional
 - You could add files to the context with the @ button. 
-- You could select source code and activate the agent (Ctrl+Shift+A) to attache the selected lines to the contxt
+- You could select source code and activate the agent (Ctrl+Shift+A) to attach the selected lines to the context
 - You could choose the tools to be used from "Select Tools" button (on the right side of "New Chat" button). If you have installed and started MCP Servers in VS Code, their tools will be available for selection too. Don't forget to click the OK button after changing the tool selection.
 
 Click button "Stop Orchestra" to stop the servers.
