@@ -8,7 +8,7 @@
 ### How to use it 
 Llama Agent is still in development, but could produce some results with intlligent models with tools support.
 
-The best wey to prepare the environment for the agent is by selecting and Orchestra (group of models). So, below is the standard workflow:
+The best wey to prepare the environment for the agent is by selecting an Orchestra (group of models). So, below is the standard workflow:
 1. Select "Show Llama Agent" from llama-vscode menu or Ctrl+Shift+A to show Llama Agent. 
 2. Click "Orhestra" button and select orchestra, which supports agent, for your needes. This will download the required models and start llama.cpp servers with them. For the external servers (like OpenRouter) llama-vscode will ask for api key if needed.
 3. Write your request and send it with Enter or the Send button.
@@ -20,3 +20,4 @@ Optional
 
 Click button "Stop Orchestra" to stop the servers.
 Click button "Selected Models" to show details about the selected models
+
