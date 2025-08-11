@@ -21,3 +21,14 @@ Optional
 Click button "Stop Orchestra" to stop the servers.
 Click button "Selected Models" to show details about the selected models
 
+https://github.com/user-attachments/assets/72029f04-0ec0-4087-8ec3-316de88092c8
+
+
+
+
+https://github.com/user-attachments/assets/d7da8610-ebca-4d1f-b412-82d58e81a43e
+
+
+
+https://github.com/user-attachments/assets/78596474-d8ef-4d29-9b36-59cbc5308116
+
