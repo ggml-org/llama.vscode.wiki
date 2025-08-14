@@ -10,4 +10,4 @@ This way is more clear what models for what will be used.
 There are different ways to select a model
 - In Llama Agent click the button for selecting a model (completion, chat, embeddings, tools)
 - In llama-vscode menu select "Completion models..." (or chat, embeddings, tools)
-- Select an orchestra. This will select the models, which are part of the orchestra
+- Select an env. This will select the models, which are part of the env
