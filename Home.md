@@ -24,7 +24,7 @@
 
 ### [Local ai runner](https://github.com/ggml-org/llama.vscode/wiki/Local-ai-runner)
 
-### [Chat with AI about llama vscode](https://github.com/ggml-org/llama.vscode/wiki/Chat-with-AI-about-llama-vscode)](https://github.com/ggml-org/llama.vscode/wiki/Chat-with-AI-about-llama-vscode)
+### [Chat with AI about llama vscode](https://github.com/ggml-org/llama.vscode/wiki/Chat-with-AI-about-llama-vscode)
 
 ### [Chat with AI](https://github.com/ggml-org/llama.vscode/wiki/Chat-with-AI) 
 
