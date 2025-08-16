@@ -18,6 +18,7 @@ Select "Completion models..." from llama-vscode menu
 Enter the requested properties.  
 For local models name, local start command and endpoint are required  
 For external servers name and endpoint are required  
+Use models, which support FIM (Fill In the Middle), for example Qwen2.5-Coder-1.5B-Q8_0-GGUF
 
 - Delete models  
 Select the model you want to delete from the list and delete it.

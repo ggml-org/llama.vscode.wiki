@@ -18,6 +18,7 @@ Select "Tools models..." from llama-vscode menu
 Enter the requested properties.  
 For local models name, local start command and endpoint are required  
 For external servers name and endpoint are required  
+Use models, which support tools usage, for example gpt-oss-20b-GGUF
 
 - Delete models  
 Select the model you want to delete from the list and delete it.
