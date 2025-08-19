@@ -11,3 +11,9 @@ llama-vscode could be used as a local AI runner (as LM Studio, Ollama, etc.) . M
 5. Click "Chat" button - a web page for chat with AI will be shown in VS Code
 
 Enjoy talking with local AI.
+
+
+
+
+https://github.com/user-attachments/assets/e75e96de-878b-43db-a45b-47cc0c554697
+
