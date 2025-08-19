@@ -9,4 +9,7 @@
 OR 
 - Ctrl+Shift+M
 
-![Menu](https://github.com/user-attachments/assets/84f5f1a9-de6a-46eb-a337-2871a612cb69)
+
+
+https://github.com/user-attachments/assets/9895924d-1948-4f3c-b52e-2cce453645c8
+
