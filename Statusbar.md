@@ -8,6 +8,7 @@
 - View statistics
 - Click on "llama-vscode" status bar to show llama-vscode menu
 
-![Statusbar](https://github.com/user-attachments/assets/62562aab-93b5-4334-928f-f2a4efcf8b46)
 
+
+https://github.com/user-attachments/assets/8f0b4575-104f-471c-be3f-f3d5b58aeee1
 
