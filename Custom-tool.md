@@ -12,5 +12,6 @@ Settings:
 - Custom_tool_source: What should be returned by the tool. Could be file or a web page. Eample:  https://blog.steelph0enix.dev/posts/llama-cpp-guide/ ​The tool returns the content of the file or the web page.
 
 
+https://github.com/user-attachments/assets/46602f8c-bd45-4794-9f5c-6ebe262c396a
 
 
