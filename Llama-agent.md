@@ -26,14 +26,10 @@ Optional
 Click button "Deselect Env" (vislble if there is a selected env with agent model) to deselect the env and selected models and stop the servers, which were started by llama-vscode. 
 Click button "Selected Models" to show details about the selected models
 
-https://github.com/user-attachments/assets/72029f04-0ec0-4087-8ec3-316de88092c8
+
+
+https://github.com/user-attachments/assets/dd9da21a-6f57-477d-a55c-e4ff60b1ecb8
 
 
 
-
-https://github.com/user-attachments/assets/d7da8610-ebca-4d1f-b412-82d58e81a43e
-
-
-
-https://github.com/user-attachments/assets/78596474-d8ef-4d29-9b36-59cbc5308116
 
