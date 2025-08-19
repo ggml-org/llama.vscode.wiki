@@ -37,3 +37,7 @@ An env could be export as a .json files. This file could be shared with other us
 An env could be imported from a .json file - select a file to import it.
 
 There is also a menu item "Download/upload envs online", which opens a web page where envs could be downloaded/uploaded
+
+https://github.com/user-attachments/assets/3fb864ad-a010-4d19-97d8-fd7c9ce60494
+
+
