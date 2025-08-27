@@ -22,7 +22,7 @@ Opens a llama view with buttons for selecting envs.The button "Add Env" creates 
 Select the env you want to delete from the list and delete it.
 
 - View env...
-Select an env from the list to view all the details for this model
+Select an env from the list to view all the details for this env
 
 - Select/Start env...  
 Select env from the list. Only one Env could be selected at a time. If an env is selected, the models from this env will be selected as well and the local ones will be started.
@@ -31,7 +31,7 @@ Select env from the list. Only one Env could be selected at a time. If an env is
 Deselect the currently selected env. All models from this env will be also deselected and the local ones, started by llama-vscode will be stopped.
 
 - Export  
-An env could be export as a .json files. This file could be shared with other used, modified if needed and imported again. Select an env to export it.
+An env could be exported as a .json files. This file could be shared with other users, modified if needed and imported again. Select an env to export it.
 
 - Import  
 An env could be imported from a .json file - select a file to import it.
