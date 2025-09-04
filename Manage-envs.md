@@ -38,6 +38,7 @@ An env could be imported from a .json file - select a file to import it.
 
 There is also a menu item "Download/upload envs online", which opens a web page where envs could be downloaded/uploaded
 
+<img width="540" height="996" alt="image" src="https://github.com/user-attachments/assets/b1a78d7a-8602-451a-b304-fc967fb66696" />
 
 https://github.com/user-attachments/assets/3fb864ad-a010-4d19-97d8-fd7c9ce60494
 
