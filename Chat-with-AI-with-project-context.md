@@ -1,6 +1,6 @@
 ## Chat with AI with project context 
 
-### Requred servers
+### Required servers
 - Chat server
 - Embeddings server
 

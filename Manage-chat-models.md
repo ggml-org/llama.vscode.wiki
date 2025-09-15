@@ -14,10 +14,15 @@ Chat models configurations could be added/deleted/viewed/selected/deselected/add
 ### How to use it 
 Select "Chat models..." from llama-vscode menu  
 
-- Add models  
+- Add local model  
 Enter the requested properties.  
-For local models name, local start command and endpoint are required  
-For external servers name and endpoint are required  
+Name, local start command and endpoint are required  
+Use models, which support text completion, usually with "Instruct" in the name (for example i.e. Qwen2.5-Coder-1.5B-Instruct)
+
+- Add external model    
+Enter the requested properties.  
+Name and endpoint are required.
+Use models, which support text completion, usually with "Instruct" in the name.  
 
 - Delete models  
 Select the model you want to delete from the list and delete it.
