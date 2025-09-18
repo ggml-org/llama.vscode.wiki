@@ -1,9 +1,8 @@
-## Version 0.0.19 is released (18.08.2025)
+## Version 0.0.26 is released (18.09.2025)
 ## What is new
-* llama.cpp already supports gpt-oss with tools! If you have 20+ VRAM available, you could select env "Local, full package - min, gpt-oss 20B" and use all AI features, including Llama Agent, only with local models.
-* Llama agent UI now shows tables correctly
-* Auto select/start last used env if desired - setting Env_start_last_usedEnv_start_last_used
-* Agent (system prompt + default tools) selection is now possible ("Agents..." -> "Select/start agent" from llama-vscode menu). All agents details are stored in setting agents_list. Export/import agents is also possible, i.e. they could be shared.
+- Added rules - path to file in setting agent_rules or file llama-vscode-rules.md in project root.
+- Added agent commands (shortcut for often used prompts, in agent - press "/" and select agent command). Stored in setting agent_commands. llama-vscode menu "agent commands..." to manage them.
+- Generate commit message now checks if there is a running chat model (or endpoing_chat) 
 
 ## Setup instructions for llama.cpp server
 
