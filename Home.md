@@ -28,8 +28,6 @@
 
 ### [Chat with AI](https://github.com/ggml-org/llama.vscode/wiki/Chat-with-AI) 
 
-### [Chat with AI with project context](https://github.com/ggml-org/llama.vscode/wiki/Chat-with-AI-with-project-context) 
-
 ### [Generate commit message](https://github.com/ggml-org/llama.vscode/wiki/Generate-commit-message) 
 
 
