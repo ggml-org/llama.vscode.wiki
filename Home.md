@@ -1,8 +1,9 @@
-## Version 0.0.26 is released (18.09.2025)
+## Version 0.0.27 is released (21.09.2025)
 ## What is new
-- Added rules - path to file in setting agent_rules or file llama-vscode-rules.md in project root.
-- Added agent commands (shortcut for often used prompts, in agent - press "/" and select agent command). Stored in setting agent_commands. llama-vscode menu "agent commands..." to manage them.
-- Generate commit message now checks if there is a running chat model (or endpoing_chat) 
+- xAI Grog4 free (from OpenRouter) added to the initial models
+- Chat with AI with project context removed (agent does it better)
+- Chat with AI about llama-vscode is now with agent, not using webui
+- Agent - new buttons "Tools Model" and "Agent" -  possibility to view the selected model and agent and to change them.
 
 ## Setup instructions for llama.cpp server
 
