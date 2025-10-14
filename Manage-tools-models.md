@@ -39,6 +39,9 @@ Deselect the currently selected model. If the model is local, the llama.cpp serv
 - Add model from huggingface  
 Enter search words to find a model from huggingface. If the model is selected it will be automatically downloaded (if not yet done) and a llama.cpp server will be started with it.
 
+- Add tools model from OpenAI compatible provider  
+Add tools model from OpenAI compatible provider - OpenRouter or custom (for example local/external llama.cpp server).
+
 - Export  
 A model could be exported as a .json files. This file could be shared with other users, modified if needed and imported again. Select a model to export it.
 

@@ -30,7 +30,7 @@ Select the model you want to delete from the list and delete it.
 - View  
 Select a model from the list to view all the details for this model
 
-- Selected  
+- Select  
 Select a model from the list to select it. If the model is a local one (has a command in local start command) a llama.cpp server with this model will be started. Only one completion model could be selected at a time.
 
 - Deselect  
@@ -38,6 +38,9 @@ Deselect the currently selected model. If the model is local, the llama.cpp serv
 
 - Add model from huggingface  
 Enter search words to find a model from huggingface. If the model is selected it will be automatically downloaded (if not yet done) and a llama.cpp server will be started with it.
+
+- Add completion model from OpenAI compatible provider  
+Add completion model from OpenAI compatible provider - OpenRouter or custom (for example local/external llama.cpp server).
 
 - Export  
 A model could be exported as a .json files. This file could be shared with other users, modified if needed and imported again. Select a model to export it.
