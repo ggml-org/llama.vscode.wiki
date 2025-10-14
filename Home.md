@@ -1,9 +1,7 @@
-## Version 0.0.32 is released (05.10.2025)
+## Version 0.0.34 is released (05.10.2025)
 ## What is new
-- predefined model DeepSeek V3.1 free 163,800 context (OpenRouter) added
-- predefined model Z.AI: GLM 4.5 Air (free): GLM 4.5 Air - 128.000 context (OpenRouter) added
-- Added agent "Ask" is for review, analysis and suggestions for the code without changing the files
-- Some bugs are fixed
+- Edit Agent view added
+- Add model from OpenAI compatible provider is now possible
 
 ## Setup instructions for llama.cpp server
 
