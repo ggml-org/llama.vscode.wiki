@@ -1,7 +1,8 @@
-## Version 0.0.34 is released (05.10.2025)
+## Version 0.0.37 is released (18.11.2025)
 ## What is new
-- Edit Agent view added
-- Add model from OpenAI compatible provider is now possible
+- Add image as context in Agent view is now possible (for now just one image)
+- Qwen3 VL 30B A3B Instruct model added as predefined tools model (OpenRouter). It could work with images.
+
 
 ## Setup instructions for llama.cpp server
 
