@@ -13,4 +13,5 @@ Settings:
 - plan_review_frequency: Sets how often the todo items are sent to the agent to remind/review what is the current state of the plan
 - tool_update_todo_list_enabled - controls if the tool is enabled
 
+<img width="750" height="922" alt="image" src="https://github.com/user-attachments/assets/a4049df0-17da-4c6d-868f-a6bcbfa5f65c" />
 
