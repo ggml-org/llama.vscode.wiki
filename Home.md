@@ -1,7 +1,6 @@
-## Version 0.0.37 is released (18.11.2025)
+## Version 0.0.38 is released (30.12.2025)
 ## What is new
-- Add image as context in Agent view is now possible (for now just one image)
-- Qwen3 VL 30B A3B Instruct model added as predefined tools model (OpenRouter). It could work with images.
+- update_todo_list is added (based on the Roocode tool with the same name). With this the agent could plan and track the execution.
 
 
 ## Setup instructions for llama.cpp server
