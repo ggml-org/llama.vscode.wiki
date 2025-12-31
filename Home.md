@@ -1,6 +1,9 @@
-## Version 0.0.38 is released (30.12.2025)
+## Version 0.0.39 is released (31.12.2025)
 ## What is new
-- update_todo_list is added (based on the Roocode tool with the same name). With this the agent could plan and track the execution.
+
+- Skills (https://agentskills.io/home) could be now used with llama-vscode
+- skills_folder setting determines where are skills descriptions. If empty the <project_folder>/skills folder is used by default
+- Anthropic models support skills best. I guess, the open source models will catch up.
 
 
 ## Setup instructions for llama.cpp server
