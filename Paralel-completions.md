@@ -11,3 +11,6 @@ The setting max_parallel_completions determines how many completions are generat
 
 Settings:
 - max_parallel_completions: The max number of parallel completions to generate. Default is 3.
+
+[Screencast from 2026-01-05 15-05-00.webm](https://github.com/user-attachments/assets/41fa92f8-88db-4079-9574-486fb4286c79)
+
