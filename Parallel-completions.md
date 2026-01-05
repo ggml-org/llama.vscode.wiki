@@ -5,7 +5,7 @@ Llama-vscode generates parallel code completions (default 3) if a version of lla
 The setting max_parallel_completions determines how many completions are generated.
 
 ### How to use it
-1. Run the completion model and start codeing
+1. Run the completion model and start coding
 2. When a code completion is shown, press Ctrl+] to show the next completion, Ctrl+[ to show the previous completion
 
 
