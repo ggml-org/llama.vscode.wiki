@@ -1,10 +1,11 @@
-## Version 0.0.39 is released (31.12.2025)
+## Version 0.0.40 is released (05.01.2025)
 ## What is new
 
-- Skills (https://agentskills.io/home) could be now used with llama-vscode
-- skills_folder setting determines where are skills descriptions. If empty the <project_folder>/skills folder is used by default
-- Anthropic models support skills best. I guess, the open source models will catch up.
-
+Generation of multiple completions in parallel:
+- Setting max_parallel_completions determines how many completions to generate in parallel (default 3)
+- Shortcuts - Alt+] - next completion, Alt+[ - previous completion
+- Requires llama.cpp after December, 6, 2025 (commit c42712b) but is backword compatible (generates one completion for older versions)
+- [More details](https://github.com/ggml-org/llama.vscode/wiki/Parallel-completions)
 
 ## Setup instructions for llama.cpp server
 
