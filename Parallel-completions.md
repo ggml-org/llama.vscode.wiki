@@ -7,6 +7,7 @@ The setting max_parallel_completions determines how many completions are generat
 ### How to use it
 1. Run the completion model and start coding
 2. When a code completion is shown, press Ctrl+] to show the next completion, Ctrl+[ to show the previous completion
+3. Alternatively - you could hover over the shown completion and when the toolbar is shown click the arrows to show the other completions.
 
 
 Settings:
