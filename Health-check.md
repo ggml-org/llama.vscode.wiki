@@ -15,3 +15,9 @@ Settings:
 - Health_check_chat_enabled: Enable/disable health check for chat model
 - Health_check_embs_enabled: Enable/disable health check for embedding model
 - Health_check_tools_enabled: Enable/disable health check for tools model
+
+<img width="580" height="779" alt="image" src="https://github.com/user-attachments/assets/dca91333-687e-4856-b187-25df50d17b1c" />
+
+<img width="580" height="779" alt="image" src="https://github.com/user-attachments/assets/bb29e0c8-85b4-4e7a-a3d9-f2d9a1679d3d" />
+
+
