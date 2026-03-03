@@ -1,11 +1,15 @@
-## Version 0.0.40 is released (05.01.2025)
+## Version 0.0.44 is released (03.03.2026)
 ## What is new
 
-Generation of multiple completions in parallel:
-- Setting max_parallel_completions determines how many completions to generate in parallel (default 3)
-- Shortcuts - Alt+] - next completion, Alt+[ - previous completion
-- Requires llama.cpp after December, 6, 2025 (commit c42712b) but is backword compatible (generates one completion for older versions)
-- [More details](https://github.com/ggml-org/llama.vscode/wiki/Parallel-completions)
+- Subagents implemented (with tool delegate_task) - now each agent, which has "Available as Subagent" checked could be used as a subagent
+
+- new agent - Unit Test Writer
+
+- new tool create_agent
+
+- new agent "Agent creator"
+
+- Files SOUL.md and USER.md (if available in the project root) will be added to the context
 
 ## Setup instructions for llama.cpp server
 
