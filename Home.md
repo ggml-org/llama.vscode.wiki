@@ -1,3 +1,12 @@
+## Version 0.0.45 is released (04.03.2026)
+## What is new
+
+- Configurable debounce for inline completion requests - setting debounce_ms. 
+llama-vscode will wait debounce_ms after a keystroke before sending a request to the LLM for inline code completion. If in the meantime there is another keystroke, the request for the previous keystroke is cancelled. Useful on low end hardware to avoid triggering code completion on every keystroke.
+
+- Notification "Extension is updated" is shown only on version change, not on every setting change (as was before)
+
+
 ## Version 0.0.44 is released (03.03.2026)
 ## What is new
 
@@ -10,6 +19,7 @@
 - new agent "Agent creator"
 
 - Files SOUL.md and USER.md (if available in the project root) will be added to the context
+
 
 ## Setup instructions for llama.cpp server
 
