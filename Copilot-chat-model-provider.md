@@ -4,7 +4,7 @@
 Llama-vscode could be used as a VS Code copilot chat model provider. With other words llama-vscode could provide models for the copilot. The provided models could be from local models or openrouter.com or other appliation, which servers the tools models for llama-vscode. This way you could automatically download and start locally models by llama.cpp and llama-vscode and use them with Copilot for free.
 
 ### How to use it
-1. Start tools model from llama-vscode (local or external)  
+1. Select/Start tools model from llama-vscode (local or external)  
 <img width="485" height="875" alt="copilotSelectToolsModel" src="https://github.com/user-attachments/assets/caa33531-22f4-46dd-b429-7498c45c93e9" />
   
 2. In VS Code Copilot show the models list -> Other Models -> Manage Models  
