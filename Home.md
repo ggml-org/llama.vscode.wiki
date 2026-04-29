@@ -1,3 +1,16 @@
+## Version 0.0.46 is released (29.04.2026)
+## What is new
+
+llama.vscode could provide models for VS Code Copilot now:
+1. Start tools model from llama-vscode (local or external)  
+2. In VS Code Copilot show the models list -> Other Models -> Manage Models  
+3. Make the models (all models available by the application serving the tools model are shown) you want to use visible (click on the left of the model name)  
+4. Select the desired model from Copilot and start using it
+
+Not needed tools from Copilot could be unchecked to reduce contex size if local model is used.
+
+
+
 ## Version 0.0.45 is released (04.03.2026)
 ## What is new
 
