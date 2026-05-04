@@ -1,3 +1,11 @@
+## Version 0.0.46 is released (04.05.2026)
+## What is new
+
+- Multiline field for Edit with AI  
+- Qwen3.5 models added as predefined (2B, 4B, 9B) - good for tools and chat  
+- API Key is used (if needed and provided) on getting list of models on adding OpenAI Compatible model
+
+
 ## Version 0.0.46 is released (29.04.2026)
 ## What is new
 
