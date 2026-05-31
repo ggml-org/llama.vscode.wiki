@@ -1,4 +1,31 @@
-## Version 0.0.46 is released (04.05.2026)
+## Version 0.0.48 is released (04.05.2026)
+## What is new
+
+Thanks to @danielrobbins we have the following improvements (mainly for llama-vscode as VS Code Copilot models provider):
+
+Fix chat context budgeting and overflow handling
+This is the main fix. The extension now behaves as a modern llama.cpp client that trusts and leverages live runtime information that the server makes available, including actual calls to get real tokenization numbers from the server when possible. Uses the full server API surface, and fails correctly when the budget is wrong.
+
+Fix empty streamed chat responses after compaction
+This fixes a streaming bug where a valid final response could be dropped and show up as empty.
+
+Polish empty-response diagnostics UI
+This improves the user-facing error and logging when the provider gets an empty response (clear reason rather than general error)
+
+Handle reasoning-only empty chat responses
+This handles the case where a reasoning model uses up the whole response budget internally and returns no visible text, causing an error.
+
+Raise chat output cap to quarter context window
+This removes an overly small fixed output limit and replaces it with a more reasonable cap based on the model’s context size (output cap is 0.25 of context window, which is reasonable as an emergency failsafe.)
+
+Log per-turn chat token usage
+This adds per-turn token usage logging so it is easier to see what each request and response is actually consuming.
+
+Fix shared-context model metadata display
+This fixes the context size shown in the VS Code model UI so shared-context llama.cpp models no longer appear to have roughly double their real window size (original PR fixed this to not report 12K context window)
+
+
+## Version 0.0.47 is released (04.05.2026)
 ## What is new
 
 - Multiline field for Edit with AI  
