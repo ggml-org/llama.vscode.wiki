@@ -1,7 +1,7 @@
 ## Version 0.0.48 is released (01.06.2026)
 ## What is new
 
-Thanks to @danielrobbins we have the following improvements (mainly for llama-vscode as VS Code Copilot models provider):
+Thanks to @danielrobbins we have the following improvements:
 
 Fix chat context budgeting and overflow handling
 This is the main fix. The extension now behaves as a modern llama.cpp client that trusts and leverages live runtime information that the server makes available, including actual calls to get real tokenization numbers from the server when possible. Uses the full server API surface, and fails correctly when the budget is wrong.
