@@ -15,7 +15,7 @@ llama-vscode is an extension for code completion, chat with ai and agentic codin
 - For agentic coding - select 'Show Llama Agent' from llama.vscode menu (or Ctrl+Shift+A) and start typing your questions or requests (uses tools model and embeddings model for some tools, most intelligence needed, local usage supported, but you could also use external, paid providers for better results)
 
 
-If you want to use llama-vscode only for code completion - you could disable RAG from   llama-vscode menu to avoid indexing files.
+If you want to use llama-vscode only for code completion - you could disable RAG from llama-vscode menu to avoid indexing files.
 
 
 If you are an existing user - you could continue using llama-vscode as before.

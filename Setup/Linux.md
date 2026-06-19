@@ -1,5 +1,13 @@
 ## Setup llama.cpp server for Linux 
 
+Make sure you have brew package manager installed (from https://brew.sh/). You could install brew with the command 
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```   
+Show llama-vscode menu (Ctrl+Shift+M) and select "Install/upgrade llama.cpp" (if not yet done). After that add/select the models you want to use. 
+
+Alternatively you could do it manually:
+
 1. Download the release files for your OS from [llama.cpp releases.](https://github.com/ggerganov/llama.cpp/releases) (or build from source).  
 2. Add the bin folder to PATH, so that it is globally available
 
