@@ -25,21 +25,21 @@ The configurations below are left for a reference, but now it is possible to do 
 CPU only
 
 ```bash
-llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --port 8012 -ub 512 -b 512 --ctx-size 0 --cache-reuse 256
+llama serve -hf ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --port 8012 -ub 512 -b 512 --ctx-size 0 --cache-reuse 256
 ```
 
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM 
 ```bash 
-`llama-server --fim-qwen-7b-default -ngl 99`  
+`llama serve --fim-qwen-7b-default -ngl 99`  
 ```
 - less than 16GB VRAM  
 ```bash
-`llama-server --fim-qwen-3b-default -ngl 99`  
+`llama serve --fim-qwen-3b-default -ngl 99`  
 ```
 - less than 8GB VRAM  
 ```bash
-`llama-server --fim-qwen-1.5b-default -ngl 99`  
+`llama serve --fim-qwen-1.5b-default -ngl 99`  
 ```
 If the file is not available (first time) it will be downloaded (this could take some time) and after that llama.cpp server will be started.  
   
@@ -59,21 +59,21 @@ Same like code completion server, but use chat model and a little bit different 
 
 CPU-only:  
 ```bash
-`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+`llama serve -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
 ```
 
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM  
 ```bash
-`llama-server -hf ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+`llama serve -hf ggml-org/Qwen2.5-Coder-7B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
 ```
 - less than 16GB VRAM  
 ```bash
-`llama-server -hf ggml-org/Qwen2.5-Coder-3B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+`llama serve -hf ggml-org/Qwen2.5-Coder-3B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
 ```
 - less than 8GB VRAM  
 ```bash
-`llama-server -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
+`llama serve -hf ggml-org/Qwen2.5-Coder-1.5B-Instruct-Q8_0-GGUF --port 8011 -np 2`  
 ```
 
 
@@ -87,5 +87,5 @@ With Nvidia GPUs and installed cuda drivers
 *Instructions*  
 Same like code completion server, but use embeddings model and a little bit different parameters. 
 ```bash  
-`llama-server -hf ggml-org/Nomic-Embed-Text-V2-GGUF --port 8010 -ub 2048 -b 2048 --ctx-size 2048 --embeddings`  
+`llama serve -hf ggml-org/Nomic-Embed-Text-V2-GGUF --port 8010 -ub 2048 -b 2048 --ctx-size 2048 --embeddings`  
 ```

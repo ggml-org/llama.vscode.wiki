@@ -5,7 +5,7 @@ llama-vscode is an extension for code completion, chat with ai and agentic codin
 
 ### How to use it 
 1. Install llama.cpp  
-- Show llama-vscode menu by clicking "llama-vscode" in the status bar or by Ctrl+Shift+M, and select 'Install/upgrade llama.cpp' (sometimes restart is needed to adjust the paths to llama-server)
+- Show llama-vscode menu by clicking "llama-vscode" in the status bar or by Ctrl+Shift+M, and select 'Install/upgrade llama.cpp' (sometimes restart is needed to adjust the paths to llama serve)
 2. Select env (group of models) for your needs from llama-vscode menu.  
 - This will download (only the first time) the models and run llama.cpp servers locally (or use external servers endpoints, depends on env)
 3. Start using llama-vscode  

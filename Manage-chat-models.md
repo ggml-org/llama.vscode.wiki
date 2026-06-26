@@ -6,7 +6,7 @@
 ### Overview
 Chat models configurations are stored and could be reused. For simplicity the term "chat models" will be used as a synonim for chat models configurations.
 Chat models could be for local models (run by llama-vscode) and for externally run servers.
-They have properties: name, local start command (llama-server command to start a server with this model locally), ai model (as required by the provider), endpoint, is key required  
+They have properties: name, local start command (llama serve command to start a server with this model locally), ai model (as required by the provider), endpoint, is key required  
  
 
 Chat models configurations could be added/deleted/viewed/selected/deselected/added from huggingface/exported/imported
