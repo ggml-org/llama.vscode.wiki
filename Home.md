@@ -1,3 +1,20 @@
+## Version 0.0.50 is released (26.06.2026)
+## What is new
+
+* Option for using standard shell script for llama.cpp installation (brew / winget also available)
+* Use "llama server" instead of llama-server to start a local server
+* Added one predefined local model with Multi Token Prediction: Qwen3.6-27B-GGUF:Q8_0 MTP (LOCAL) (VRAM>20)
+
+
+## Version 0.0.49 is released (26.06.2026)
+## What is new
+
+* User dialogs are now two types - popup dialogs (for short texts) and dialogs in editor (for long texts)
+* Setting popup_max_chars (default 160) determines what is the max length of short texts (popup dialogs used for them)
+* Automatic installation of llama.cpp on Linux, provided brew package manager is available
+* Delete Chat button added in the llama-vscode panel
+
+
 ## Version 0.0.48 is released (01.06.2026)
 ## What is new
 
