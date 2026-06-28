@@ -14,10 +14,11 @@ Llama agent asks for permission for executing terminal command. However, if the 
 ### How to use it 
 The best wey to prepare the environment for the agent is by selecting an Env (group of models). So, below is the standard workflow:
 1. Select "Show Llama Agent" from llama-vscode menu or Ctrl+Shift+A to show Llama Agent. 
-2. Click "Select Env" button and select env, which supports agent, for your needes. This will download the required models and start llama.cpp servers with them. For the external servers (like OpenRouter) llama-vscode will ask for api key if needed.
-3. Write your request and send it with Enter or the "Send" button.
+2. Click "Select Env" button and select env, which supports agent, for your needes. This will download the required models and start llama.cpp servers with them. For the external servers (like OpenRouter)   llama-vscode will ask for api key if needed.  
+3. Write your request and send it with Enter or the "Send" button.  
+4. During the agent loop you could also send prompt - enter a prompt and press Enter or click the second "Send" button (on the right side)
 
-You could also use the agent only with tools model selected. In this case the tool search_source will not work (requires chat and embeddins server)
+You could also use the agent only with tools model selected. In this case the tool search_source will use tools instead of chat server and filtering with embeddins server will be skipped.
 
 Optional
 - You could add files to the context with the @ button or just by entering "@". 
