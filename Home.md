@@ -1,3 +1,12 @@
+## Version 0.0.51 is released (28.06.2026)
+## What is new
+
+- Agent UI is changed - a button is added for sending a prompt during agent loop (entering text and Enter has the same effect)
+- If a prompt is sent during the agent loop - the LLM receives it at earliest possible time
+- A bug with calling terminal command is fixed
+
+
+
 ## Version 0.0.50 is released (26.06.2026)
 ## What is new
 
