@@ -1,3 +1,11 @@
+## Version 0.0.52 is released (13.07.2026)
+## What is new
+
+- New tool get_errors for getting file or project errors (prompts reused from copilot)
+- New tool rename_symbol for renaming a symbol (variable, function, etc. in the whole project) (prompts reused from copilot)
+- Auto memory added: settings auto_memory_enabled (true by default), max_auto_memory_files (10 by default). The agent could store persistent memory across conversations automatically (project specific).
+
+
 ## Version 0.0.51 is released (28.06.2026)
 ## What is new
 
