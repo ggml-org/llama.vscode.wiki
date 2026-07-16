@@ -1,3 +1,11 @@
+## Version 0.0.53 is released (16.07.2026)
+## What is new
+
+- New setting rag_ignore_file for excluding files/folders from RAG indexing
+- Fix for showing Chat with AI window inside VS Code
+- Fix in agent chat - a failed request to AI doesn't prevent the following requests in the same chat
+
+
 ## Version 0.0.52 is released (13.07.2026)
 ## What is new
 
