@@ -1,3 +1,10 @@
+## Version 0.0.53 is released (19.07.2026)
+## What is new
+- Implement dynamically loaded tools (tools on demand) feature for Kimi K3 (works only for moonshot.ai). This optimizes the token usage and reduces the price of using kimi k3. [More details]( https://platform.kimi.ai/docs/guide/use-dynamic-tool-loading)
+- Add predefined kimi k3 tools models for OpenRouter and moonshot.ai
+- Add predefined copilot agent (uses system prompt based on VS Code copilot system prompt)
+
+
 ## Version 0.0.53 is released (16.07.2026)
 ## What is new
 
