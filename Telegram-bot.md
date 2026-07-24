@@ -5,7 +5,7 @@
 - Embeddings server (if search_source tool is used)
 
 ### Overview
-You can program from your phone with llama-vscode and Telegram. Part of the agent functionality of llama-vscode could be used from Telegram (i.e. from phone) via a Telegram Bot.  The user creates a Telegram Bot and sets it's token in setting telegram_api_token. After that all messages to this bot are forwarded to the agent in llama-vscode. The AI agent answers are sent to the user in Telegram. For security reasons, only users from a white list (setting telegram_bot_users) are allowed to use the bot.  
+You can program from your phone with llama-vscode and Telegram. Part of the agent functionality of llama-vscode could be used from Telegram (i.e. from phone) via a Telegram Bot.  The user creates a Telegram Bot and sets it's token in setting telegram_api_token. After that all messages to this bot are forwarded to the agent in llama-vscode. The AI agent answers are sent to the user in Telegram. For security reasons, only users from a white list (setting telegram_bot_users) are allowed to use the bot. The bot answers, for example to /help command, are provided in the language, which is set in setting "Language". 
 
 ### How to use it 
 1. Create a Telegram Bot and set it's token in setting telegram_api_token. Creating a bot in Telegram is simple - open bot @BotFather, click Start and execute the command /newbot. There you will see the bot API token.
@@ -30,4 +30,5 @@ Here are the commands (messages, which starts with "/"), which the bot can execu
 - telegram_bot_users - List of users, which are allowed to use the bot.
 - telegram_bot_enabled - Enable/disable the bot
 - telegram_chunk_size - The size of the chunks (in chars), which are sent as AI response to Telegram. Each chunk is a separate message.
+- language - The language, on which the bot provides help and other bot specific answers.
 
