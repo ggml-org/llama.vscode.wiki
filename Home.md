@@ -1,3 +1,9 @@
+## Version 0.0.56 is released (27.07.2026)
+## What is new
+- Telegram bot commands exteded and simplified. [More details](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)
+- Agent commands prompt could now include terminal commands in format !'<terminal_command>'. The prompt is preprocessed - the commands are executed and replaced with the result of the execution in the prompt.
+
+
 ## Version 0.0.55 is released (24.07.2026)
 ## What is new
 - Now you could access your llama-vscode agents from your phone with a Telegram bot. [More details](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)
