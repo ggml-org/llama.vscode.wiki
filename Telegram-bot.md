@@ -18,11 +18,14 @@ Here are the commands (messages, which starts with "/"), which the bot can execu
 /env - shows the current tools model and agent
 /models - shows the available models
 /agents - shows the available agents 
-/set-model n - sets the model to the n-th model. (models numbers are available from command /models)
-/set-agent n - sets the agent to the n-th agent. (agents numbers are available from command /agents) 
+/setmodel n - sets the model to the n-th model. (models numbers are available from command /models)
+/setagent n - sets the agent to the n-th agent. (agents numbers are available from command /agents) 
 /stop - stops the agent 
 /status - shows the current status of the agent 
-/chat n - gets the last n  characters of the current chat. If n is not specified, the last 1000 characters are returned 
+/chat n - gets the last n  characters of the current chat. If n is not specified, the last 1000 characters are returned
+/newchat - stops the current chat and starts a new chat
+/setlang xx - sets the language, which is used by the bot: bg - Bulgarian (Български), cn - Chinese (中文), en - English, fr - French (Français), de - German (Deutsch), ru - Russian (Русский), es - Spanish (Español)
+/ - shows available commands
 /help - shows help information for using the bot
 
 ### Settings:
