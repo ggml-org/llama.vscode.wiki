@@ -34,12 +34,11 @@ Here are the commands (messages, which start with "/"), which the bot can execut
 - telegram_chunk_size - The size of the chunks (in chars), which are sent as AI response to Telegram. Each chunk is a separate message.
 - language - The language, on which the bot provides help and other bot specific answers.
 
-https://github.com/user-attachments/assets/4c566517-82be-491f-bedd-bf99261093dc
+<img width="320" height="711" alt="telegram1" src="https://github.com/user-attachments/assets/7ce2b664-24de-40e2-b1ff-fde17287a9d6" />
 
-https://github.com/user-attachments/assets/faac8394-5430-4a59-ba20-bc2f35417eab
+<img width="320" height="711" alt="telegram2" src="https://github.com/user-attachments/assets/a0f7abdd-7665-4008-b1bb-8b79e3e90eb8" />
 
-https://github.com/user-attachments/assets/3e576039-2b8f-4b1e-90c1-63cc36c918ca
-
+<img width="320" height="711" alt="telegram3" src="https://github.com/user-attachments/assets/6d7ee073-2b57-4937-9145-a4427a666ddf" />
 
 
 
