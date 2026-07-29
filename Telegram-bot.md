@@ -11,8 +11,9 @@ You can program from your phone with llama-vscode and Telegram. Part of the agen
 1. Create a Telegram Bot. Creating a bot in Telegram is simple - open bot @BotFather, click Start and execute the command /newbot. There you will see the bot API token.
 2. Set the bot API token in setting telegram_api_token
 3. Find your user id in Telegram (in Telegram bot @userinofobot send "/start") and add it to setting telegram_bot_users
-4. Enable the bot in setting telegram_bot_enabled
-Every message to your Telegram bot (from point1) will be will be forwarded to the agent in llama-vscode and the bot will send back the answer.
+4. Enable the bot in setting telegram_bot_enabled  
+
+Every message to your Telegram bot (from 1.) will be forwarded to the agent in llama-vscode and the bot will send back the answer.  
 Here are the commands (messages, which start with "/"), which the bot can execute (if the message doesn't start with "/", it is sent to the agent) :
 /env - shows the current tools model and agent
 /models - shows the available models
