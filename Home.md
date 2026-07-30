@@ -4,6 +4,7 @@
 - Deep links support added. Now VS Code and and a llama-vscode view could be opened from a link. Example [vscode://ggml-org.llama-vscode?view=agent&prompt=Hello](vscode://ggml-org.llama-vscode?view=agent&prompt=Hello) opens VS Code and llama-vscode agent and writes in the prompt box "Hello". [More details](https://github.com/ggml-org/llama.vscode/wiki/Deep-link)
 - Logo changed
 - New setting tool_permit_file_delete - allow or deny deletion of files. Now the setting tool_permit_file_changes is only for file changes.
+- New setting tools_permission_timeout - The timeout (in seconds) for providing tool execution permission. If not answered withing this timeout, the agent will assume a silent answer with No. Default 600 seconds. 
 
 ## Version 0.0.56 is released (27.07.2026)
 ## What is new

@@ -20,6 +20,9 @@ Here are the commands (messages, which start with "/"), which the bot can execut
 - /agents - shows the available agents 
 - /setmodel n - sets the model to the n-th model. (models numbers are available from command /models)
 - /setagent n - sets the agent to the n-th agent. (agents numbers are available from command /agents) 
+- /tools - lists all tools with a check for the active ones
+- /addtools x,y,z - sets the active tools (x,y,z are the numbers of the tools from /tools command)
+- /removetools x,y,z - removes the tools (x,y,z are the numbers of the tools from /tools command)  
 - /stop - stops the agent 
 - /status - shows the current status of the agent 
 - /chat n - gets the last n  characters of the current chat. If n is not specified, the last 1000 characters are returned
