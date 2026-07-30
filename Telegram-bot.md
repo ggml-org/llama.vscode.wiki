@@ -34,6 +34,7 @@ Here are the commands (messages, which start with "/"), which the bot can execut
 - telegram_bot_enabled - Enable/disable the bot.   
 - telegram_chunk_size - The size of the chunks (in chars), which are sent as AI response to Telegram. Each chunk is a separate message.    
 - language - The language, on which the bot provides help and other bot specific answers.  
+- tools_permission_timeout - The timeout (in seconds) for givint tool execution permission. If not answered withing this timeout, the agent will assume a silent answer with No. Default 600 seconds.
 
 <img width="320" height="711" alt="telegram1" src="https://github.com/user-attachments/assets/7ce2b664-24de-40e2-b1ff-fde17287a9d6" />
 
