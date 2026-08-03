@@ -27,7 +27,7 @@ No GPUs
 ```
 With GPUs     
 ```bash
-`llama serve.exe --fim-qwen-1.5b-default --port 8012 -ngl 99`  
+`llama serve.exe --fim-qwen-1.5b-default --port 8012`  
 ```  
 If you've installed llama.cpp with winget you could skip the .exe suffix and use just llama serve in the commands.  
 
@@ -57,15 +57,15 @@ CPU-only:
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM  
 ```bash
-`llama serve.exe -hf qwen2.5-coder-7b-instruct-q8_0.gguf --port 8011 -np 2 -ngl 99`  
+`llama serve.exe -hf qwen2.5-coder-7b-instruct-q8_0.gguf --port 8011 -np 2`  
 ```
 - less than 16GB VRAM  
 ```bash
-`llama serve.exe -hf qwen2.5-coder-3b-instruct-q8_0.gguf --port 8011 -np 2 -ngl 99`  
+`llama serve.exe -hf qwen2.5-coder-3b-instruct-q8_0.gguf --port 8011 -np 2`  
 ```
 - less than 8GB VRAM  
 ```bash
-`llama serve.exe -hf qwen2.5-coder-1.5b-instruct-q8_0.gguf --port 8011 -np 2 -ngl 99` 
+`llama serve.exe -hf qwen2.5-coder-1.5b-instruct-q8_0.gguf --port 8011 -np 2` 
 ```
 
 

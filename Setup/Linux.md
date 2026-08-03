@@ -31,15 +31,15 @@ llama serve -hf ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF --port 8012 -ub 512 -b 512
 With Nvidia GPUs and installed cuda drivers  
 - more than 16GB VRAM 
 ```bash 
-`llama serve --fim-qwen-7b-default -ngl 99`  
+`llama serve --fim-qwen-7b-default`  
 ```
 - less than 16GB VRAM  
 ```bash
-`llama serve --fim-qwen-3b-default -ngl 99`  
+`llama serve --fim-qwen-3b-default`  
 ```
 - less than 8GB VRAM  
 ```bash
-`llama serve --fim-qwen-1.5b-default -ngl 99`  
+`llama serve --fim-qwen-1.5b-default`  
 ```
 If the file is not available (first time) it will be downloaded (this could take some time) and after that llama.cpp server will be started.  
   
