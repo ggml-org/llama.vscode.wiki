@@ -1,3 +1,8 @@
+## Version 0.0.58 is released (03.08.2026)
+## What is new
+- New agent commands were added - disable_completions, enable_completions, disable_rag, enable_rag, select_help_agent, select_tools_model_kimi_k3 (Kimi K3 tools on demand), etc.
+
+
 ## Version 0.0.57 is released (31.07.2026)
 ## What is new
 - Telegram bot - new commands /tools, /addtools, /removetools [More details](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)
@@ -6,6 +11,7 @@
 - Logo changed
 - New setting tool_permit_file_delete - allow or deny deletion of files. Now the setting tool_permit_file_changes is only for file changes.
 - New setting tools_permission_timeout - The timeout (in seconds) for providing tool execution permission. If not answered withing this timeout, the agent will assume a silent answer with No. Default 600 seconds. 
+
 
 ## Version 0.0.56 is released (27.07.2026)
 ## What is new

@@ -26,7 +26,7 @@ Here are the commands (messages, which start with "/"), which the bot can execut
 - /stop - stops the agent 
 - /status - shows the current status of the agent 
 - /chat n - gets the last n  characters of the current chat. If n is not specified, the last 1000 characters are returned
-- /newchat - stops the current chat and starts a new chat
+- /newchat, /new - stops the current chat and starts a new chat
 - /setlang xx - sets the language, which is used by the bot: bg - Bulgarian (Български), cn - Chinese (中文), en - English, fr - French (Français), de - German (Deutsch), ru - Russian (Русский), es - Spanish (Español)
 - / - shows available commands
 - /help - shows help information for using the bot
@@ -37,7 +37,7 @@ Here are the commands (messages, which start with "/"), which the bot can execut
 - telegram_bot_enabled - Enable/disable the bot.   
 - telegram_chunk_size - The size of the chunks (in chars), which are sent as AI response to Telegram. Each chunk is a separate message.    
 - language - The language, on which the bot provides help and other bot specific answers.  
-- tools_permission_timeout - The timeout (in seconds) for givint tool execution permission. If not answered withing this timeout, the agent will assume a silent answer with No. Default 600 seconds.
+- tools_permission_timeout - The timeout (in seconds) for giving tool execution permission. If not answered within this timeout, the agent will assume a silent answer with No. Default 600 seconds.
 
 <img width="320" height="711" alt="telegram1" src="https://github.com/user-attachments/assets/7ce2b664-24de-40e2-b1ff-fde17287a9d6" />
 
