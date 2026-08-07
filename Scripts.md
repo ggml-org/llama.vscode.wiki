@@ -17,7 +17,7 @@ endif
 return The parallel completions are set in correct range
 ```
 
-Variables: Use set to set varName value (no need to define them). value could be a llama-vscode command (as in the above script). User $varName to get the value. Variables have no types for now. They are represented internally as strings. However, in the if statement, if the values of the both operands are numbers, the comaprison is done as a comparison of numbers.
+Variables: Use set to set value (no need to define variables). value just a string, number or could be a llama-vscode command (as in the above script). Use $varName to get the value (note the $ prefix). Variables have no types for now. They are represented internally as strings. However, in the if statement, if the values of the both operands are numbers, the comparison is done as a comparison of numbers.
 
 llama-vscode commands: Some examples are getSetting <setting_name>, setSetting <setting_name> <value> setToolsModel <model_name>, setCompletionModel <model_name>, setEnv <env_name>, deselectToolsModel, deselectCompletionModel, runTerminalCommand <command>, etc.
 
@@ -26,7 +26,7 @@ if else endif: As is visible from the example above, there are no brackets, but 
 Comments: The lines starting with // are comments and are ignored during execution.
 
 ### How to use it
-For example the scripts could be used in agent commands. If the field "is script" of the agent command is true, the content of the prompt field of the agent command is interpreted as script is executed. If the prompt contains a path to a file, the content of the file is executed.
+For example the scripts could be used in agent commands. If the field "is script" of the agent command is true, the content of the prompt field of the agent command is interpreted as a script and is executed. If the prompt contains a path to a file, the content of the file is executed.
 
 
 Settings:
