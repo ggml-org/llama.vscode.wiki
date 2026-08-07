@@ -1,10 +1,19 @@
+## Version 0.0.59 is released (07.08.2026)
+### What is new
+- [Scripts](https://github.com/ggml-org/llama.vscode/wiki/Scripts) are introduced - something like macroses for llama-vscode. Scripts are written in a simple DSL language, which supports execution of llama-vscode commands for selecting/deselecting models, agent, env, changing settings, executing terminal commands etc. The scripts also support variables, if/else statements and comments. The scripts could be used as a content of the agent commands (agent commands are shown by pressing / in the agent prompt field). The plan is in future the scripts to be used in the hooks (not yet introduced)
+- The agent commands, which send prompt to the agent are now visualized with [p] preffix, while those, which execute scripts and do not send prompt are visualized with [s] preffix.
+- New setting scripts_folder - the files in this folder with extension .lvs are considered as agent script commands and are shown on entering "/" in the agent prompt field. Those commands do not send prompt to the agent.
+- More informative errors in case of problems with code completion.
+- Telegram bot - the /chat command for showing the current chat (last xx chars) is availabe even while the agent is running.
+
+
 ## Version 0.0.58 is released (03.08.2026)
-## What is new
+### What is new
 - New agent commands were added - disable_completions, enable_completions, disable_rag, enable_rag, select_help_agent, select_tools_model_kimi_k3 (Kimi K3 tools on demand), etc.
 
 
 ## Version 0.0.57 is released (31.07.2026)
-## What is new
+### What is new
 - Telegram bot - new commands /tools, /addtools, /removetools [More details](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)
 - Telegram bot - user confirmation of terminal commands, changing or deleting files is now possible from Telegram. [More details](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)
 - Deep links support added. Now VS Code and and a llama-vscode view could be opened from a link. Example [vscode://ggml-org.llama-vscode?view=agent&prompt=Hello](vscode://ggml-org.llama-vscode?view=agent&prompt=Hello) opens VS Code and llama-vscode agent and writes in the prompt box "Hello". [More details](https://github.com/ggml-org/llama.vscode/wiki/Deep-link)
@@ -14,26 +23,26 @@
 
 
 ## Version 0.0.56 is released (27.07.2026)
-## What is new
+### What is new
 - Telegram bot commands exteded and simplified. [More details](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)
 - Agent commands prompt could now include terminal commands in format !'<terminal_command>'. The prompt is preprocessed - the commands are executed and replaced with the result of the execution in the prompt.
 - Kimi K3 - dynamically loaded tools (tools on demand) fix - prevent sending the same tool definition several times.
 
 
 ## Version 0.0.55 is released (24.07.2026)
-## What is new
+### What is new
 - Now you could access your llama-vscode agents from your phone with a Telegram bot. [More details](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)
 
 
 ## Version 0.0.54 is released (19.07.2026)
-## What is new
+### What is new
 - Added predefined kimi k3 tools models for OpenRouter and moonshot.ai
 - Implemented dynamically loaded tools (tools on demand) feature for Kimi K3 (works only for moonshot.ai). This optimizes the token usage and reduces the price of using kimi k3. [More details]( https://platform.kimi.ai/docs/guide/use-dynamic-tool-loading)
 - Added predefined copilot agent (uses system prompt based on VS Code copilot system prompt)
 
 
 ## Version 0.0.53 is released (16.07.2026)
-## What is new
+### What is new
 
 - New setting rag_ignore_file for excluding files/folders from RAG indexing
 - Fix for showing Chat with AI window inside VS Code
@@ -41,7 +50,7 @@
 
 
 ## Version 0.0.52 is released (13.07.2026)
-## What is new
+### What is new
 
 - New tool get_errors for getting file or project errors (prompts reused from copilot)
 - New tool rename_symbol for renaming a symbol (variable, function, etc. in the whole project) (prompts reused from copilot)
@@ -49,7 +58,7 @@
 
 
 ## Version 0.0.51 is released (28.06.2026)
-## What is new
+### What is new
 
 - Agent UI is changed - a button is added for sending a prompt during agent loop (entering text and Enter has the same effect)
 - If a prompt is sent during the agent loop - the LLM receives it at earliest possible time
@@ -57,7 +66,7 @@
 
 
 
-## Version 0.0.50 is released (26.06.2026)
+### Version 0.0.50 is released (26.06.2026)
 ## What is new
 
 * Option for using standard shell script for llama.cpp installation (brew / winget also available)
