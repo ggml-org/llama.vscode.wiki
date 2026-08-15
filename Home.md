@@ -1,3 +1,11 @@
+## Version 0.0.60 is released (15.08.2026)
+### What is new
+- Fix environment auto-start persistence
+- Add OrcaRouter as an OpenAI-compatible provider (enables adding models in the same way as from OpenRounter - from the menu)
+- Telegram bot new command "//" - shows all agent commands
+- Telegram bot - the agent commands are now requested with simeple /<command>, not with //<command> anymore, to facilitate the execution of the command inside telegram (just tap on it from the list if it contains only acceptable chars for telegram command)
+- Script files (suffix .lvs) from folder of the setting scripts_folder are availabe as script commands in the agent.
+
 ## Version 0.0.59 is released (07.08.2026)
 ### What is new
 - [Scripts](https://github.com/ggml-org/llama.vscode/wiki/Scripts) are introduced - something like macroses for llama-vscode. Scripts are written in a simple DSL language, which supports execution of llama-vscode commands for selecting/deselecting models, agent, env, changing settings, executing terminal commands etc. The scripts also support variables, if/else statements and comments. The scripts could be used as a content of the agent commands (agent commands are shown by pressing / in the agent prompt field). The plan is in future the scripts to be used in the hooks (not yet introduced)
