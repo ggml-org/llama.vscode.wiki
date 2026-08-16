@@ -28,7 +28,8 @@ Here are the commands (messages, which start with "/"), which the bot can execut
 - /chat n - gets the last n  characters of the current chat. If n is not specified, the last 1000 characters are returned
 - /newchat, /new - stops the current chat and starts a new chat
 - /setlang xx - sets the language, which is used by the bot: bg - Bulgarian (Български), cn - Chinese (中文), en - English, fr - French (Français), de - German (Deutsch), ru - Russian (Русский), es - Spanish (Español)
-- / - shows available commands
+- / - shows available telegram bot commands
+- // - shows the available agent commands
 - /help - shows help information for using the bot
 
 ### Settings:  
