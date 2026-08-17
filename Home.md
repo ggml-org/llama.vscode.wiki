@@ -1,3 +1,11 @@
+## Version 0.0.61 is released (17.08.2026)
+### What is new
+- Improve edit text with AI and edit multiple files with AI - adding context from .md files is now possible
+- Fix loosing agent context files on hiding and showing agent view
+- Agent Reminders added - for example periodically reminds the agent about the correct format of the edit_file tool input parameter (setting reminder_edit_file_frequency). 
+- Default models introduced - if a model is not selected, the default one (if any) is selected automatically
+
+
 ## Version 0.0.60 is released (15.08.2026)
 ### What is new
 - Fix environment auto-start persistence
@@ -5,6 +13,7 @@
 - Telegram bot new command "//" - shows all agent commands
 - Telegram bot - the agent commands are now requested with simeple /<command>, not with //<command> anymore, to facilitate the execution of the command inside telegram (just tap on it from the list if it contains only acceptable chars for telegram command)
 - Script files (suffix .lvs) from folder of the setting scripts_folder are availabe as script commands in the agent.
+
 
 ## Version 0.0.59 is released (07.08.2026)
 ### What is new
