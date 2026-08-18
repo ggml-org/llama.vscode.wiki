@@ -9,5 +9,8 @@ Deselect env from llama-vscode ui or from llama-vscode menu, "Deselect/stop env.
 
 There is a page in llama-vscode UI with the current environment details. From there it is possible to change the current environment and also save it (i.e. create a new env)
 
+### Settings
+only_one_local_model - if true - on selecting a local model, the other selected local models are deselected/stopped. This is valid for completion, chat and tools models. Embeddings models are small and therefore excuded from the group. By default it is false.
+
 <img width="540" height="996" alt="image" src="https://github.com/user-attachments/assets/b1a78d7a-8602-451a-b304-fc967fb66696" />
 

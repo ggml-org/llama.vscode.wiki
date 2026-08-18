@@ -1,3 +1,10 @@
+## Version 0.0.62 is released (18.08.2026)
+### What is new
+- Tool edit_file is reimplemented - now it uses simple search/replace and requires the file to be read after the latest modification
+- Property only_one_local_model added for ease of use with local models. If true - on selecting a local model, the other selected local models are deselected/stopped. This is valid for completion, chat and tools models. Embeddings models are small and therefore excuded from the group. By default it is false.
+
+
+
 ## Version 0.0.61 is released (17.08.2026)
 ### What is new
 - Improve edit text with AI and edit multiple files with AI - adding context from .md files is now possible
@@ -84,7 +91,7 @@
 
 
 ### Version 0.0.50 is released (26.06.2026)
-## What is new
+### What is new
 
 * Option for using standard shell script for llama.cpp installation (brew / winget also available)
 * Use "llama server" instead of llama-server to start a local server
@@ -92,7 +99,7 @@
 
 
 ## Version 0.0.49 is released (26.06.2026)
-## What is new
+### What is new
 
 * User dialogs are now two types - popup dialogs (for short texts) and dialogs in editor (for long texts)
 * Setting popup_max_chars (default 160) determines what is the max length of short texts (popup dialogs used for them)
@@ -101,7 +108,7 @@
 
 
 ## Version 0.0.48 is released (01.06.2026)
-## What is new
+### What is new
 
 Thanks to @danielrobbins we have the following improvements:
 
@@ -128,7 +135,7 @@ This fixes the context size shown in the VS Code model UI so shared-context llam
 
 
 ## Version 0.0.47 is released (04.05.2026)
-## What is new
+### What is new
 
 - Multiline field for Edit with AI  
 - Qwen3.5 models added as predefined (2B, 4B, 9B) - good for tools and chat  
@@ -136,7 +143,7 @@ This fixes the context size shown in the VS Code model UI so shared-context llam
 
 
 ## Version 0.0.46 is released (29.04.2026)
-## What is new
+### What is new
 
 llama.vscode could provide models for VS Code Copilot now:
 1. Start tools model from llama-vscode (local or external)  
@@ -149,7 +156,7 @@ Not needed tools from Copilot could be unchecked to reduce contex size if local 
 
 
 ## Version 0.0.45 is released (04.03.2026)
-## What is new
+### What is new
 
 - Configurable debounce for inline completion requests - setting debounce_ms. 
 llama-vscode will wait debounce_ms after a keystroke before sending a request to the LLM for inline code completion. If in the meantime there is another keystroke, the request for the previous keystroke is cancelled. Useful on low end hardware to avoid triggering code completion on every keystroke.
@@ -158,7 +165,7 @@ llama-vscode will wait debounce_ms after a keystroke before sending a request to
 
 
 ## Version 0.0.44 is released (03.03.2026)
-## What is new
+### What is new
 
 - Subagents implemented (with tool delegate_task) - now each agent, which has "Available as Subagent" checked could be used as a subagent
 
