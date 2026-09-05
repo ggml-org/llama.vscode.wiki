@@ -1,3 +1,18 @@
+## Version 0.0.65 is released (05.09.2026)
+### What is new
+- Move agent view on the left or on the right side of VS Code - click button "..." and select the appropriate action 
+- Drag&drop files to the agent. On drop the Shift key should be pressed. 
+- Use the editor as an alternative of the agent chat input box. The tendency is to write more prompts than source code. Now you can use a decent editor to prepare the long and structured prompts. Write the prompt in the editor (for example in a .md file) and press Ctrl+Alt+Enter (or use the context menu) to send it directly to the agent. Controlled by settings send_prompt_from_editor_enabled and remove_sent_prompt_from_editor.
+- New predefined models (OrcaRouter): DeepSeek V4 Flash 0731, GPT-6 Astra, Claude Fable 5.1
+
+
+## Version 0.0.64 is released (02.09.2026)
+### What is new
+- Compact command added (configure the number of last messages to keep with setting Chats_msgs_keep)
+- Agents view - information about the last request tokens/price and chat tokens/price
+- Chat with AI - new button "Show in browser" - shows the webui in a browser, where the copy buttons work
+
+
 ## Version 0.0.63 is released (19.08.2026)
 ### What is new
 - New tool added - multi_edit_file - does multiple edits in a single file
