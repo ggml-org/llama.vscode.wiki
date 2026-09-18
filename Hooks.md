@@ -60,3 +60,6 @@ Here is an example `hooks.json` file:
 - Inline scripts support variables and functions from the llama-vscode scripting language. Use `$variableName` syntax to reference variables.
 - External script files (e.g., `.lvs`) must be located relative to the `hooks_folder`.
 
+
+
+
