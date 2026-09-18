@@ -38,7 +38,6 @@ Now you could start using llama-vscode extension for code completion.
 ### Chat server  
 *Used for*  
     - Chat with AI  
-    - Chat with AI with project context  
     - Edit with AI  
     - Generate commit message  
 
@@ -71,7 +70,7 @@ With Nvidia GPUs and installed cuda drivers
 
 ### Embeddings server  
 *Used for*  
-    - Chat with AI with project context  
+    - tool search_source    
 
 *LLM type*  
     - Embedding    

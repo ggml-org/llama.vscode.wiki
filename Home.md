@@ -1,6 +1,11 @@
+## Version 0.0.67 is released (18.09.2026)
+### What is new
+- Hooks are introduced (experimental). For now only for events preToolUse and postToolUse. [More details in the wiki](https://github.com/ggml-org/llama.vscode/wiki/Hooks).
+
+
 ## Version 0.0.66 is released (16.09.2026)
 ### What is new
-- User text in the agent chat is now in a bubble
+- User text in the agent chat is now in a bubblehooks
 - Information message on starting VS Code about setting agent is removed
 - New commands in the agent chat - manage_completion_models, manage_chat_models, manage_embeddings_models, manage_tools_models. They open a menu with the commands to manage the models - add, delete, view etc.
 

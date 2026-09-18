@@ -47,7 +47,6 @@ If the file is not available (first time) it will be downloaded (this could take
 ### Chat server  
 *Used for*  
     - Chat with AI  
-    - Chat with AI with project context  
     - Edit with AI  
     - Generage commit message  
 
@@ -79,7 +78,7 @@ With Nvidia GPUs and installed cuda drivers
 
 ### Embeddings server  
 *Used for*  
-    - Chat with AI with project context  
+    - tool search_source  
 
 *LLM type*  
     - Embedding    

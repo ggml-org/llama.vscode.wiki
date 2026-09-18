@@ -37,7 +37,6 @@ If the file is not available (first time) it will be downloaded (this could take
 ### Chat server  
 *Used for*  
     - Chat with AI  
-    - Chat with AI with project context  
     - Edit with AI  
     - Generage commit message  
 
@@ -68,7 +67,7 @@ With Nvidia GPUs and installed cuda drivers
 
 ### Embeddings server  
 *Used for*  
-    - Chat with AI with project context  
+    - tool search_source  
 
 *LLM type*  
     - Embedding    
@@ -78,4 +77,8 @@ Same like code completion server, but use embeddings model and a little bit diff
 ```bash
 `llama serve -hf ggml-org/Nomic-Embed-Text-V2-GGUF --port 8010 -ub 2048 -b 2048 --ctx-size 2048 --embeddings`  
 ```
+
+
+
+
 
