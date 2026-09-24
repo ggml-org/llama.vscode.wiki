@@ -59,6 +59,7 @@ Here is an example `hooks.json` file:
 - The `matcher` field uses regular expressions, so you can match multiple tools (e.g., `edit_file|write_file` matches both).
 - Inline scripts support variables and functions from the llama-vscode scripting language. Use `$variableName` syntax to reference variables.
 - External script files (e.g., `.lvs`) must be located relative to the `hooks_folder`.
+- If a preToolUse hook script returns a string, which starts with "stop", the tool will not be called.
 
 
 
