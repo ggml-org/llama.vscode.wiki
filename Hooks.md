@@ -39,6 +39,8 @@ Here is an example `hooks.json` file:
 |-------|-------------|
 | `preToolUse` | Executed **before** a tool is called. |
 | `postToolUse` | Executed **after** a tool has completed. |
+| `userPromptSubmit` | Executed **before** the prompt is submitted to the agent. Could prevent submitting the prompt if  the return value starts with "stop loop" |
+| `stop` | Executed **after** the agent loop has completed. Could prevent stopping the agent if the return value starts with "continue" (the complete return value is sent to the agent so that it knows how to continue).|
 
 ### Available Variables
 
@@ -47,6 +49,7 @@ Here is an example `hooks.json` file:
 | `$eventName` | The name of the event. |
 | `$toolName` | The name of the tool (if applicable). |
 | `$file_path` | The path to the file - for tools edit_file, read_file, multi_edit_file | 
+| `$prompt` | The submitted prompt - for userPromptSubmit event |
 
 ### Settings
 
@@ -60,7 +63,4 @@ Here is an example `hooks.json` file:
 - Inline scripts support variables and functions from the llama-vscode scripting language. Use `$variableName` syntax to reference variables.
 - External script files (e.g., `.lvs`) must be located relative to the `hooks_folder`.
 - If a preToolUse hook script returns a string, which starts with "stop", the tool will not be called.
-
-
-
 

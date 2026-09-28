@@ -1,3 +1,10 @@
+## Version 0.0.68 is released (28.09.2026)
+### What is new
+- Two more hooks events are introduced (experimental) - userPromptSubmit (before agent loop is started) and stop (after agent loop is stopped). [More details in the wiki](https://github.com/ggml-org/llama.vscode/wiki/Hooks).
+- The list of the modified files in the agent view is now with hyperlinks, which open the corresponding files in the editor.
+- Syntax error fixed in Readme.md
+
+
 ## Version 0.0.67 is released (18.09.2026)
 ### What is new
 - Hooks are introduced (experimental). For now only for events preToolUse and postToolUse. [More details in the wiki](https://github.com/ggml-org/llama.vscode/wiki/Hooks).
