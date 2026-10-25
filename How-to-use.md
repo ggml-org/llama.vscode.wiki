@@ -18,8 +18,6 @@ llama-vscode is an extension for code completion, chat with ai and agentic codin
 If you want to use llama-vscode only for code completion - you could disable RAG from llama-vscode menu to avoid indexing files.
 
 
-If you are an existing user - you could continue using llama-vscode as before.
-
-
 For more details - select 'View Documentation' from llama-vscode menu
+
 

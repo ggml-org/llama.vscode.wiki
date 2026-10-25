@@ -1,3 +1,8 @@
+## Version 0.0.72 is released (25.10.2026)
+### What is new
+- Improve agent chat UI
+- Drag & drop files from OS (drag & drop from VS Code stopped working since VS Code version 1.41.0)
+
 ## Version 0.0.71 is released (23.10.2026)
 ### What is new
 - Agent tool web_browser added (for searching in internet)
