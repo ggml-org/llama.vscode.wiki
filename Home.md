@@ -1,3 +1,11 @@
+## Version 0.0.74 is released (28.10.2026)
+### What is new
+- Send prompt in sesson (between tool calls) fixed
+- Search files in agent chat is now independent from the RAG indexing
+- Auto-start default tools model for agent
+
+
+
 ## Version 0.0.73 is released (26.10.2026)
 ### What is new
 - Kimi K3.1 Pro and Kimi K3.1 Pro Highspeed added as predefined models for providers - moonshotai (supports tools on demand), openrouter, orcarouter
