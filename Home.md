@@ -1,8 +1,9 @@
-## Version 0.0.75 is released (30.10.2026)
+## Version 0.0.75 is released (01.11.2026)
 ### What is new
 - regex_search tool is changed to be independent from RAG search.
 - Refactor  tool run_terminal_command
 - For Windows the procedure for installing lama.cpp is changed. If option llama app is selected - the web page llama.app is opened instead of running shell script.
+- Tools permissoins modes introduced - AllowAll, AutoAskIfUnsure, AutoDenyIfUnsure, Ask
 
 ## Version 0.0.74 is released (28.10.2026)
 ### What is new
