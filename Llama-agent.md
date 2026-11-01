@@ -2,7 +2,7 @@
 
 ### Requred servers
 - Tools server
-- Embeddings server (if search_source tool is used)
+- Embeddings server (optional - enables embeddings filtering of tool search_source results)
 
 ### Overview
 Llama agent uses AI and tools to answer questions, change and add files and do everythin eles, which is provided by the tools.  
@@ -28,7 +28,7 @@ The best wey to prepare the environment for the agent is by selecting an Env (gr
 3. Write your request and send it with Enter or the "Send" button.  
 4. During the agent loop you could also send prompt - enter a prompt and press Enter or click the second "Send" button (on the right side)
 
-You could also use the agent only with tools model selected. In this case the tool search_source will use tools instead of chat server and filtering with embeddins server will be skipped.
+You could also use the agent only with tools model selected. In this case the tool search_source will use tools instead of chat server and filtering with embeddins server will be skipped. Tool search_source works without RAG indexing and without an embeddings server - it then searches the project files directly and ranks the fragments with BM25.
 
 Optional
 - You could add files to the context with the @ button or just by entering "@". 
