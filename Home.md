@@ -1,4 +1,4 @@
-## Version 0.0.77 is released (06.11.2026)
+## Version 0.0.78 is released (13.11.2026)
 ### What is new
 - Executed times to agent commands added
 - Agent Command Editor fix - after changing views the loaded comand is not lost
