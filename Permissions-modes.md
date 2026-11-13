@@ -9,10 +9,11 @@ Permissions modes control whether and how the agent's tool calls are executed. T
 - **Ask**: The user is asked for confirmation.
 
 ### How It Works
-The default mode is `Ask`. You can change the mode in two ways:
+The default mode is `Ask`. You can change the mode in the following ways:
 
 - Change the `tools_permissions_mode` setting.
 - In the agent chat view, click the permissions mode button at the bottom-left, next to the agent selector button.
+- From the Telegram bot (see the [Telegram section](https://github.com/ggml-org/llama.vscode/wiki/Telegram-bot)) with the commands /permissions (lists the modes) and /setpermission (changes the mode).
 
 ### Settings
 

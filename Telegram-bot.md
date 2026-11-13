@@ -31,7 +31,9 @@ Here are the commands (messages, which start with "/"), which the bot can execut
 - / - shows available telegram bot commands
 - // - shows the available agent commands
 - /help - shows help information for using the bot
-
+- /tokens - shows the tokens used in the last request and in the current chat, with their price if available
+- /permissions - shows the current tools permissions mode (setting tools_permissions_mode) and the available modes
+- /setpermission x - sets the tools permissions mode by number or name. (the modes are available from command /permissions, i.e. "1", "AllowAll", "auto ask")
 ### Settings:  
 - telegram_api_token - Telegram Bot token  
 - telegram_bot_users - List of users, which are allowed to use the bot.  
