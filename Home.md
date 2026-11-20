@@ -1,3 +1,9 @@
+## Version 0.0.79 is released (20.11.2026)
+### What is new
+- Changed files in agent chat view optimization - only names are shown and the path is shown as a tooltip 
+- OpenAI compatible providers added - Requesty
+
+
 ## Version 0.0.78 is released (13.11.2026)
 ### What is new
 - Executed times to agent commands added

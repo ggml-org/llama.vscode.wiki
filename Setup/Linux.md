@@ -88,3 +88,4 @@ Same like code completion server, but use embeddings model and a little bit diff
 ```bash  
 `llama serve -hf ggml-org/Nomic-Embed-Text-V2-GGUF --port 8010 -ub 2048 -b 2048 --ctx-size 2048 --embeddings`  
 ```
+
