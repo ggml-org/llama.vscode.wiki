@@ -1,3 +1,9 @@
+## Version 0.0.80 is released (30.11.2026)
+- Agent command editor extended with a configuration for model, agent, and tools.
+- Prompts and queries may contain `{{variable}}` placeholders which are replaced before the prompt is sent: `{{today}}` (current date, `YYYY-MM-DD`), `{{now}}` (date and time), `{{time}}`, `{{weekday}}`, `{{iso_datetime}}` (UTC), `{{unix_time}}`, `{{year}}`, `{{month}}`, `{{day}}`, `{{workspace_folder}}`, `{{workspace_name}}`, `{{git_branch}}`, `{{platform}}`, `{{language}}`, `{{agent_command}}`, `{{session_id}}`, `{{auto_memory_folder}}`, `{{user}}`, `{{home_folder}}`. Dates are local time; use `{{iso_datetime}}` when a machine parses the value. Unknown names are left as they are, `\{{` escapes a placeholder. Disable with setting `prompt_variables_enabled`.
+- OpenAI compatible providers added - AIGROW, Lazu, Onomeo, TeamoRouter, MartLLM (renamed from UberLLM), LLMTR
+
+
 ## Version 0.0.79 is released (20.11.2026)
 ### What is new
 - Changed files in agent chat view optimization - only names are shown and the path is shown as a tooltip 
