@@ -1,3 +1,8 @@
+## Version 0.0.82 is released (15.12.2026)
+### What is new
+- Add predefined model DeepSeek V4.1 Flash 1214
+- Add a menu item (shortcut) in the agent chat view menu, which opens on clicking button "...". This menu item is "Add tools model from OpenAI compatible provider...".
+
 ## Version 0.0.81 is released (14.12.2026)
 ### What is new
 - fix: guard FIM repetition checks at end of file ([#277](https://github.com/ggml-org/llama.vscode/issues/277)) (Alex Castillo González)
