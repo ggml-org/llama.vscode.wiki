@@ -2,6 +2,10 @@
 ### What is new
 - Add predefined model DeepSeek V4.1 Flash 1214
 - Add a menu item (shortcut) in the agent chat view menu, which opens on clicking button "...". This menu item is "Add tools model from OpenAI compatible provider...".
+- Match end-of-line patterns in CRLF files in regex_search (Chorispora)
+- fix(agent): keep tool_calls paired with tool results when summarizing history (Alex Castillo González)
+- Preserve split UTF-8 characters in streamed chat and agent responses (Chorispora)
+- OpenAI compatible provider added - Infer
 
 ## Version 0.0.81 is released (14.12.2026)
 ### What is new
